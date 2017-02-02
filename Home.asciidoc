@@ -1,0 +1,8 @@
+* xfree bar is a customized toolbar on windows ie. 
+* what's xfree bar customized:
+. layout of toolbar by a configure file.(xml)
+. button background image, style.
+. combobox style.
+. drag separator to control toolbar layout. 
+
+* image::http://www.codereba.com/img/xfreebar.jpg[ui]
