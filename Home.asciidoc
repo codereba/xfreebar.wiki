@@ -5,4 +5,4 @@
 . combobox style.
 . drag separator to control toolbar layout. 
 
-* image::http://www.codereba.com/img/xfreebar.jpg[ui]
+image::http://www.codereba.com/img/xfreebar.jpg[ui]
